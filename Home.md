@@ -1,22 +1,6 @@
-Welcome to the Urho3D wiki!
-
-* [First Application](first-application)
-* [Using SDK](Using-SDK)
-* [Profiling](Profiling)
-* [Editor Overview](Editor)
-  * [Plugins](Plugins)
-* [C# Support](C%23-support)
-* [External subsystems and samples](External-subsystems-and-samples)
-* [rbfx and Urho3D differences](rbfx-and-Urho3D-differences)
-* [Migration from vanilla Urho3D](Migration-from-vanilla-Urho3D)
-
----
-
-[Draft documentation for ek/renderer branch]
-
 **Disclaimer**: this wiki doesn't attempt to describe every single feature, class or function in the framework.
-It merely offers high-level overview of framework systems and features.
-Otherwise it would be too expensive to maintain.
+It merely offers high-level overview of subsystems and features.
+It would be too expensive to maintain otherwise.
 Use this wiki together with reading framework headers in `Source/Urho3D/*` and relevant comments.
 
 ### Tutorials
