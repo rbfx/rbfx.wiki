@@ -18,10 +18,11 @@ Use this wiki together with reading framework headers in `Source/Urho3D/*` and r
 * [rbfx and Urho3D differences](rbfx-and-Urho3D-differences)
 * [Migration from vanilla Urho3D](Migration-from-vanilla-Urho3D)
 
-### Folder hierarchy
+### Project Structure
 
 * `Source/Tools/Editor/`: WIP Editor, somewhat useful;
 * `Source/Samples/`: Code-friendly samples showing how to use different features;
+* `Source/Tests/`: Unit tests checked automatically by CI;
 * `Source/Urho3D/`: Main code of the framework:
   * `Audio`: Audio playback utilities and scene components;
   * `Container`: Generic containers and container-related code;
@@ -46,13 +47,15 @@ Use this wiki together with reading framework headers in `Source/Urho3D/*` and r
   * `UI`: Legacy Urho UI. **Not maintained.**
   * `Urho2D`: 2D rendering and physics. **Not maintained.**
 
-### UI overview
+### Asset Workflow
 
-* `Urho3D/UI/` is legacy built-in Urho3D UI system. It is the most flexible UI solution, but it requires the biggest amount of hand-holding as well. You can do everything, but you will have to write a lot of code to make it work smoothly. Not actively maintained, bug fixes and minor tweaks only.
-* `Urho3D/RmlUI/` is the integration of RmlUI library. Work in progress, but it is already useful. HTML/CSS like UI which requires certain knowledge to setup, but it supports data bindings and UI generation natively. DPI-aware. Check out RmlUI documentation.
-* `Urho3D/SystemUI/` is the integration of Dear ImGUI library. Unlike other two UIs, it supports multiple native windows. It's not recommended to use it for actual game. Use this UI for Editor add-ons or other tools.
+TODO: Write me
 
-### Rendering overview
+### Scene and Animation
+
+TODO: Write me
+
+### Graphics and Rendering
 
 * [Low-level rendering API](Low-level-Rendering-API)
 * [Scene rendering pipeline](Scene-Rendering-Pipeline)
@@ -67,3 +70,13 @@ Use this wiki together with reading framework headers in `Source/Urho3D/*` and r
   * [Textures](Texture-Resources)
   * [Techniques](Rendering-Techniques)
   * [Shaders](Rendering-Shaders)
+
+### Multiplayer and Networking
+
+TODO: Write me
+
+### UI Overview
+
+* `Urho3D/UI/` is legacy built-in Urho3D UI system. It is the most flexible UI solution, but it requires the biggest amount of hand-holding as well. You can do everything, but you will have to write a lot of code to make it work smoothly. Not actively maintained, bug fixes and minor tweaks only.
+* `Urho3D/RmlUI/` is the integration of RmlUI library. Work in progress, but it is already useful. HTML/CSS like UI which requires certain knowledge to setup, but it supports data bindings and UI generation natively. DPI-aware. [Check out RmlUI documentation](https://mikke89.github.io/RmlUiDoc/).
+* `Urho3D/SystemUI/` is the integration of Dear ImGUI library. Unlike other two UIs, it supports multiple native windows. It's not recommended to use it for actual game. Use this UI for Editor add-ons or other tools. [Check out Dear ImGUI documentation](https://github.com/ocornut/imgui/wiki).
