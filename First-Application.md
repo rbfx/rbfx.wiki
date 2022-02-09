@@ -1,10 +1,10 @@
 This is a gentle introduction into writing your first application using the engine.
 
 1. Create a directory for your first project.
-2. Clone repository into that directory: `git clone https://github.com/rokups/rbfx.git`
+2. Clone repository into that directory: `git clone https://github.com/rbfx/rbfx.git`
 3. Create `CMakeLists.txt` file. This is your application project file.
 ```CMake
-cmake_minimum_required (VERSION 3.4.3)
+cmake_minimum_required (VERSION 3.14)
 
 # Name your project. Can be anything.
 project (MyAwesomeGame)
@@ -19,7 +19,7 @@ set (CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set (CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 
 # Include cloned engine directory in a build.
-add_subdirectory(Urho3D)
+add_subdirectory(rbfx)
 
 # Define executable name.
 add_executable(AwesomeGame WIN32 main.cpp)
