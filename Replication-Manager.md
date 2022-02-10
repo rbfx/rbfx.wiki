@@ -1,8 +1,8 @@
 # Replication Manager
 
-### Overview
+## Overview
 
-**NOTE**: Until Legacy Scene Replication is removed, all nodes and components **must** be created in `LOCAL` mode!
+**Note**: Until Legacy Scene Replication is removed, all nodes and components **must** be created in `LOCAL` mode!
 
 `ReplicationManager` is the core component that drives `Scene` replication over `Network`.
 
@@ -28,7 +28,7 @@
 
   `ClientReplica` utility class performs all client-side logic.
 
-### Time Management
+## Time Management
 
 Time on server (aka **ServerTime**) is discrete and advances with specified frequency (30 frames per second by default).
 
@@ -50,29 +50,40 @@ This diagram (hopefully) illustrates the relationship between **ServerTime**, **
 
 [[images/Network-Times.svg]]
 
-### Sequence of the Frame on Server
+## Sequence of the Frame on Server
 
 Sequence of the network frame on the server:
 
 1. All incoming messages are processed.
+
 1. Index of current frame is incremented.
+
 1. `BeginServerNetworkFrame` event is sent. User input may be applied here.
+
 1. Logic and physics is updated for the whole network frame.
+
 1. `EndServerNetworkFrame` event is sent. Server state may be tracked here.
+
 1. Update is sent to clients.
 
-### Sequence of the Frame on Client
+## Sequence of the Frame on Client
 
 Network frames on the client are determined based on **InputTime**: "network frame" happens when integer part of **InputTime** changes.
 
 Sequence of the "network frame" on the client:
 
 1. All local input and incoming messages are processed.
+
 1. **ReplicaTime** and **InputTime** are updated. **InputTime** is incremented here.
+
 1. State of `NetworkObject`s is synchronized as of **ReplicaTime**.
+
 1. `BeginClientNetworkFrame` event is sent.
+
 1. Logic and physics is updated normally. Physics updates are synchronized with "network frame".
+
 1. `EndClientNetworkFrame` event is sent.
+
 1. Client input is sent to the server.
 
 If `PhysicsPreStep` event has parameter `NetworkFrame`, the current state of physical world on the client matches the state of *previous* frame on the server.
@@ -80,6 +91,9 @@ If `PhysicsPreStep` event has parameter `NetworkFrame`, the current state of phy
 Other render frames on the client have simpler sequence:
 
 1. All local input and incoming messages are processed.
+
 1. **ReplicaTime** and **InputTime** are updated.
+
 1. State of `NetworkObject`s is synchronized as of **ReplicaTime**.
+
 1. Logic and physics is updated normally.
