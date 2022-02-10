@@ -72,8 +72,9 @@ This is intentional and allows to distinguish objects that are being initialized
 
 |Relevance|Description|
 |-|-|
-|`Irrelevant`|The client is not interested in this `NetworkObject`.|
-|`Normal`|The client needs normal updates for this `NetworkObject`. This is default relevance of any `NetworkObject`.|
+|`Irrelevant`|The client is not interested in this `NetworkObject` and it won't be aware of this object.|
+|`NoUpdates`|The client will not receive unreliable updates, but it will be aware of this object and will receive reliable updates.|
+|`NormalUpdates`|The client needs normal updates for this `NetworkObject`. This is default relevance of any `NetworkObject`.|
 |Any number greater than 1|The client needs throttled unreliable updates for this `NetworkObject`. Only every N-th unreliable update will be sent to the client.|
 
 ## Hierarchy
