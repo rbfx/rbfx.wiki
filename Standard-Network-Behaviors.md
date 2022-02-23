@@ -15,7 +15,11 @@ It may be useful for client-side prediction.
 
 ## ReplicatedAnimation
 
-TODO: Implement it
+Replicates currently playing animations of sibling `AnimationController`.
+
+Animation times are precisely synchronized.
+
+**Note**: When animation is played for the first time, its replication may be delayed.
 
 ## FilteredByDistance
 
