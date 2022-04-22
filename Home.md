@@ -67,6 +67,8 @@ TODO: Write me
     * [Zones](Rendering-Zones)
     * [Lights](Rendering-Lights)
     * [Geometries](Rendering-Geometries)
+    * [Light Probes](Rendering-Light-Probes)
+    * [Reflection Probes](Rendering-Reflection-Probes)
 * Resources:
     * [Models](Model-Resources)
     * [Materials](Material-Resources)
