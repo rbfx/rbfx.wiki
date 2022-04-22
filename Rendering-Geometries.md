@@ -23,6 +23,11 @@ For **Light Mask**, **Shadow Mask**, and **Zone Mask** descriptions, see [Zones]
 |> None|No additional lighting is applied.|
 |> Use LightMap|Geometry receives lighting from baked light maps.|
 |>&nbsp;Blend&nbsp;Light&nbsp;Probes|Geometry receives lighting from light probes cached in `GlobalIllumination`.|
+|**Reflection Mode**|Method used to apply cubemap reflection to the geometry. See [Reflection Probes](Rendering-Reflection-Probes) for more details.|
+|> Zone|Geometry receives reflection from best suited `Zone`. `ReflectionProbe`s are ignored.|
+|> Nearest Probe|Geometry receives reflection from best suited `ReflectionProbe`, or `Zone` if there is no probes.|
+|> Blend Probes|Geometry receives reflection from two best suited `ReflectionProbe`s, or `Zone` if there is no probes.|
+|> Blend Probes and Zone|Geometry receives reflection from two best suited `ReflectionProbe`s or `Zone`, whichever is more relevant.|
 |**Occlusion&nbsp;LOD&nbsp;Level**|LOD used for rendering occluder on CPU.|
 |**Bake Lightmap**|Whether to consider this geometry during light baking.|
 |**Scale in Lightmap**|Factor used to adjust texel density of lightmaps. If 0, geometry will not be present in lightmaps and will not contribute to indirect lighting. However, it will contribute to direct lighting (i.e. will cast shadows during baking)|

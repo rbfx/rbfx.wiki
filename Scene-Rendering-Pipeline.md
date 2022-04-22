@@ -152,11 +152,13 @@ This behavior cannot be disabled. Check for minimal system requirements manually
 |> Flat|Constant ambient is picked at object position. Low quality. Relatively fast. `16` bytes of per-instance overhead.|
 |> Directional|Gradient ambient is picked at object position. Best quality, worst performance. `7*16` bytes of per-instance overhead.|
 |**Enable Instancing**|Whether to enable dynamic instancing.|
+|**Cubemap&nbsp;Box&nbsp;Projection**|Whether to use box projection for configured `ReflectionProbe`s.|
 |**Depth Pre-Pass**|Whether to draw objects with `depth` pass to depth buffer only before main scene passes. May increase performance in case of heavy pixel shaders. Depth buffer is available before scene passes.|
 |**Lighting Mode**|Mode of used to render lit objects.|
 |> Forward|**Forward** lighting. All materials are rendered as expected.|
 |> Deferred Blinn-Phong|**Deferred** lighting. PBR materials may be rendered incorrectly.|
 |> Deferred PBR|**Deferred** lighting. Non-PBR materials may be rendered incorrectly.|
+|**Draw&nbsp;Debug&nbsp;Geometry**|Whether to draw geometry from `DebugRenderer`.|
 
 ### Shadow properties
 
