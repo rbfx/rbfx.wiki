@@ -2,8 +2,6 @@
 
 ## Overview
 
-**Note**: Until Legacy Scene Replication is removed, all nodes and components **must** be created in `LOCAL` mode!
-
 `ReplicationManager` is the core component that drives `Scene` replication over `Network`.
 
 `ReplicationManager` has three modes of execution:
