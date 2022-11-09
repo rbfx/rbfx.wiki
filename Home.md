@@ -1,3 +1,3 @@
 [Documentation is moved here](https://rbfx.github.io/index.html)
 
-History is preserved in [Wiki repository](https://github.com/rokups/rbfx.wiki.git)
+PS: History is preserved in Wiki repository at https://github.com/rbfx/rbfx.wiki.git
